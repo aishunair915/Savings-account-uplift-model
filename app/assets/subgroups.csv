@@ -1,0 +1,14 @@
+group,n,effect,ci_low,ci_high
+Women,793,0.112,0.062,0.162
+Men,518,0.073,0.01,0.136
+Money-patience answer 0,597,0.111,0.054,0.168
+Money-patience answer 1,317,0.091,0.011,0.171
+Money-patience answer 2,397,0.078,0.005,0.152
+Time-inconsistent,357,0.025,-0.057,0.108
+Time-consistent,954,0.122,0.078,0.166
+Higher starting balance,656,0.105,0.054,0.156
+Lower starting balance,655,0.086,0.027,0.145
+More education,706,0.087,0.036,0.138
+Less education,605,0.107,0.047,0.168
+Married,1005,0.087,0.043,0.131
+Not married,306,0.126,0.041,0.211
